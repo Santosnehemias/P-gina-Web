@@ -1,0 +1,298 @@
+/* ============================================
+   RESET Y CONFIGURACIÓN BASE
+   ============================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f1f5f9;
+    color: #334155;
+    line-height: 1.6;
+}
+
+/* ============================================
+   HEADER
+   ============================================ */
+header {
+    background: linear-gradient(135deg, #1e293b 0%, #334155 50%, #475569 100%);
+    color: #ffffff;
+    text-align: center;
+    padding: 70px 25px;
+    border-bottom: 5px solid #f59e0b;
+}
+
+header h1 {
+    font-size: 3em;
+    margin-bottom: 12px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    letter-spacing: 1px;
+}
+
+header p {
+    font-size: 1.25em;
+    color: #cbd5e1;
+    font-weight: 300;
+}
+
+/* ============================================
+   NAVEGACIÓN
+   ============================================ */
+nav {
+    background-color: #1e293b;
+    padding: 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 16px 26px;
+    font-weight: 600;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: #f59e0b;
+    color: #1e293b;
+}
+
+/* ============================================
+   MAIN Y SECCIONES
+   ============================================ */
+main {
+    max-width: 1000px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: #ffffff;
+    border-radius: 14px;
+    padding: 38px;
+    margin-bottom: 38px;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.06);
+    border-left: 6px solid #475569;
+    transition: transform 0.2s ease;
+}
+
+section:hover {
+    transform: translateY(-3px);
+}
+
+section h2 {
+    color: #1e293b;
+    font-size: 2em;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #f59e0b;
+    display: inline-block;
+}
+
+section img {
+    width: 100%;
+    height: auto;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 20px 0;
+    display: block;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+}
+
+section p {
+    margin-bottom: 14px;
+    text-align: justify;
+    font-size: 1.06em;
+}
+
+section ul {
+    margin-left: 25px;
+    margin-top: 14px;
+}
+
+section ul li {
+    margin-bottom: 10px;
+    font-size: 1.03em;
+}
+
+/* ============================================
+   CAJA DESTACADA
+   ============================================ */
+.highlight-box {
+    background-color: #f8fafc;
+    border: 2px solid #475569;
+    border-radius: 10px;
+    padding: 22px;
+    margin-top: 22px;
+}
+
+.highlight-box h3 {
+    color: #1e293b;
+    margin-bottom: 14px;
+    font-size: 1.25em;
+}
+
+.highlight-box ul {
+    margin-left: 20px;
+}
+
+.highlight-box ul li {
+    margin-bottom: 8px;
+    color: #334155;
+}
+
+/* ============================================
+   SECCIÓN DOCENTE - ESTILOS ESPECÍFICOS
+   ============================================ */
+.docente-box {
+    background-color: #fff7ed;
+    border-color: #f59e0b;
+}
+
+.docente-box h3 {
+    color: #92400e;
+}
+
+.docente-box ul li {
+    color: #78350f;
+}
+
+/* ============================================
+   FORMULARIO DE CONTACTO
+   ============================================ */
+form {
+    margin-top: 25px;
+    background-color: #f8fafc;
+    padding: 32px;
+    border-radius: 12px;
+    border: 2px solid #e2e8f0;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 700;
+    color: #1e293b;
+    font-size: 0.95em;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 1em;
+    font-family: inherit;
+    background-color: #ffffff;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #475569;
+    box-shadow: 0 0 0 4px rgba(71, 85, 105, 0.15);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+button[type="submit"] {
+    background-color: #f59e0b;
+    color: #1e293b;
+    border: none;
+    padding: 14px 38px;
+    font-size: 1.1em;
+    font-weight: 700;
+    border-radius: 8px;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+button[type="submit"]:hover {
+    background-color: #d97706;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+footer {
+    background-color: #1e293b;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 55px;
+    border-top: 4px solid #f59e0b;
+}
+
+footer p {
+    margin: 8px 0;
+    font-size: 0.95em;
+}
+
+footer p:first-child {
+    color: #ffffff;
+    font-size: 1.15em;
+    font-weight: 700;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2.1em;
+    }
+    
+    nav ul {
+        flex-direction: column;
+    }
+    
+    nav ul li a {
+        text-align: center;
+        border-bottom: 1px solid #475569;
+    }
+    
+    section {
+        padding: 24px;
+    }
+    
+    section h2 {
+        font-size: 1.6em;
+    }
+    
+    main {
+        padding: 0 12px;
+    }
+}
